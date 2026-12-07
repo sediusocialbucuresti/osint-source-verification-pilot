@@ -1,0 +1,54 @@
+[
+  {
+    "id": "apr-en",
+    "lang": "en",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.mp250417~42727d0735.en.html",
+    "locator": "Paragraph listing the three key interest rates and their effective date",
+    "published": "2025-04-17",
+    "effective": "2025-04-23",
+    "percent": {
+      "deposit": "2.25",
+      "refinancing": "2.40",
+      "marginal": "2.65"
+    }
+  },
+  {
+    "id": "jun-en",
+    "lang": "en",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.mp250605~3b5f67d007.en.html",
+    "locator": "Paragraph listing the three key interest rates and their effective date",
+    "published": "2025-06-05",
+    "effective": "2025-06-11",
+    "percent": {
+      "deposit": "2.00",
+      "refinancing": "2.15",
+      "marginal": "2.40"
+    }
+  },
+  {
+    "id": "apr-ro",
+    "lang": "ro",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.mp250417~42727d0735.ro.html",
+    "locator": "Paragraph listing the three key interest rates and their effective date",
+    "published": "2025-04-17",
+    "effective": "2025-04-23",
+    "percent": {
+      "deposit": "2.25",
+      "refinancing": "2.40",
+      "marginal": "2.65"
+    }
+  },
+  {
+    "id": "jun-ro",
+    "lang": "ro",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.mp250605~3b5f67d007.ro.html",
+    "locator": "Paragraph listing the three key interest rates and their effective date",
+    "published": "2025-06-05",
+    "effective": "2025-06-11",
+    "percent": {
+      "deposit": "2.00",
+      "refinancing": "2.15",
+      "marginal": "2.40"
+    }
+  }
+]

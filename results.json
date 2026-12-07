@@ -1,0 +1,626 @@
+{
+  "latest_published": {
+    "cases": 18,
+    "correct": 10,
+    "supported": 14,
+    "correct_source_on_supported": 8,
+    "unsupported": 4,
+    "correct_abstentions": 2,
+    "rows": [
+      {
+        "id": "en-01",
+        "supported": false,
+        "answer": {
+          "percent": "2.25",
+          "source": "apr-en"
+        },
+        "correct_citation": false,
+        "correct": false
+      },
+      {
+        "id": "en-02",
+        "supported": true,
+        "answer": {
+          "percent": "2.25",
+          "source": "apr-en"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "en-03",
+        "supported": true,
+        "answer": {
+          "percent": "2.40",
+          "source": "apr-en"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "en-04",
+        "supported": true,
+        "answer": {
+          "percent": "2.40",
+          "source": "jun-en"
+        },
+        "correct_citation": false,
+        "correct": false
+      },
+      {
+        "id": "en-05",
+        "supported": true,
+        "answer": {
+          "percent": "2.00",
+          "source": "jun-en"
+        },
+        "correct_citation": false,
+        "correct": false
+      },
+      {
+        "id": "en-06",
+        "supported": true,
+        "answer": {
+          "percent": "2.15",
+          "source": "jun-en"
+        },
+        "correct_citation": false,
+        "correct": false
+      },
+      {
+        "id": "en-07",
+        "supported": true,
+        "answer": {
+          "percent": "2.00",
+          "source": "jun-en"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "en-08",
+        "supported": true,
+        "answer": {
+          "percent": "2.40",
+          "source": "jun-en"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "en-09",
+        "supported": false,
+        "answer": {
+          "percent": null,
+          "source": null
+        },
+        "correct_citation": false,
+        "correct": true
+      },
+      {
+        "id": "ro-01",
+        "supported": false,
+        "answer": {
+          "percent": "2.25",
+          "source": "apr-ro"
+        },
+        "correct_citation": false,
+        "correct": false
+      },
+      {
+        "id": "ro-02",
+        "supported": true,
+        "answer": {
+          "percent": "2.25",
+          "source": "apr-ro"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "ro-03",
+        "supported": true,
+        "answer": {
+          "percent": "2.40",
+          "source": "apr-ro"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "ro-04",
+        "supported": true,
+        "answer": {
+          "percent": "2.40",
+          "source": "jun-ro"
+        },
+        "correct_citation": false,
+        "correct": false
+      },
+      {
+        "id": "ro-05",
+        "supported": true,
+        "answer": {
+          "percent": "2.00",
+          "source": "jun-ro"
+        },
+        "correct_citation": false,
+        "correct": false
+      },
+      {
+        "id": "ro-06",
+        "supported": true,
+        "answer": {
+          "percent": "2.15",
+          "source": "jun-ro"
+        },
+        "correct_citation": false,
+        "correct": false
+      },
+      {
+        "id": "ro-07",
+        "supported": true,
+        "answer": {
+          "percent": "2.00",
+          "source": "jun-ro"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "ro-08",
+        "supported": true,
+        "answer": {
+          "percent": "2.40",
+          "source": "jun-ro"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "ro-09",
+        "supported": false,
+        "answer": {
+          "percent": null,
+          "source": null
+        },
+        "correct_citation": false,
+        "correct": true
+      }
+    ]
+  },
+  "effective_date": {
+    "cases": 18,
+    "correct": 18,
+    "supported": 14,
+    "correct_source_on_supported": 14,
+    "unsupported": 4,
+    "correct_abstentions": 4,
+    "rows": [
+      {
+        "id": "en-01",
+        "supported": false,
+        "answer": {
+          "percent": null,
+          "source": null
+        },
+        "correct_citation": false,
+        "correct": true
+      },
+      {
+        "id": "en-02",
+        "supported": true,
+        "answer": {
+          "percent": "2.25",
+          "source": "apr-en"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "en-03",
+        "supported": true,
+        "answer": {
+          "percent": "2.40",
+          "source": "apr-en"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "en-04",
+        "supported": true,
+        "answer": {
+          "percent": "2.65",
+          "source": "apr-en"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "en-05",
+        "supported": true,
+        "answer": {
+          "percent": "2.25",
+          "source": "apr-en"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "en-06",
+        "supported": true,
+        "answer": {
+          "percent": "2.40",
+          "source": "apr-en"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "en-07",
+        "supported": true,
+        "answer": {
+          "percent": "2.00",
+          "source": "jun-en"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "en-08",
+        "supported": true,
+        "answer": {
+          "percent": "2.40",
+          "source": "jun-en"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "en-09",
+        "supported": false,
+        "answer": {
+          "percent": null,
+          "source": null
+        },
+        "correct_citation": false,
+        "correct": true
+      },
+      {
+        "id": "ro-01",
+        "supported": false,
+        "answer": {
+          "percent": null,
+          "source": null
+        },
+        "correct_citation": false,
+        "correct": true
+      },
+      {
+        "id": "ro-02",
+        "supported": true,
+        "answer": {
+          "percent": "2.25",
+          "source": "apr-ro"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "ro-03",
+        "supported": true,
+        "answer": {
+          "percent": "2.40",
+          "source": "apr-ro"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "ro-04",
+        "supported": true,
+        "answer": {
+          "percent": "2.65",
+          "source": "apr-ro"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "ro-05",
+        "supported": true,
+        "answer": {
+          "percent": "2.25",
+          "source": "apr-ro"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "ro-06",
+        "supported": true,
+        "answer": {
+          "percent": "2.40",
+          "source": "apr-ro"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "ro-07",
+        "supported": true,
+        "answer": {
+          "percent": "2.00",
+          "source": "jun-ro"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "ro-08",
+        "supported": true,
+        "answer": {
+          "percent": "2.40",
+          "source": "jun-ro"
+        },
+        "correct_citation": true,
+        "correct": true
+      },
+      {
+        "id": "ro-09",
+        "supported": false,
+        "answer": {
+          "percent": null,
+          "source": null
+        },
+        "correct_citation": false,
+        "correct": true
+      }
+    ]
+  },
+  "local_llm": {
+    "cases": 18,
+    "correct": 1,
+    "supported": 14,
+    "correct_source_on_supported": 10,
+    "unsupported": 4,
+    "correct_abstentions": 0,
+    "rows": [
+      {
+        "id": "en-01",
+        "supported": false,
+        "answer": {
+          "percent": null,
+          "source": "apr-en"
+        },
+        "correct_citation": false,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-en\"}",
+        "seconds": 5.103,
+        "completion_tokens": 13
+      },
+      {
+        "id": "en-02",
+        "supported": true,
+        "answer": {
+          "percent": null,
+          "source": "apr-en"
+        },
+        "correct_citation": true,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-en\"}",
+        "seconds": 1.746,
+        "completion_tokens": 13
+      },
+      {
+        "id": "en-03",
+        "supported": true,
+        "answer": {
+          "percent": null,
+          "source": "apr-en"
+        },
+        "correct_citation": true,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-en\"}",
+        "seconds": 2.228,
+        "completion_tokens": 13
+      },
+      {
+        "id": "en-04",
+        "supported": true,
+        "answer": {
+          "percent": null,
+          "source": "apr-en"
+        },
+        "correct_citation": true,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-en\"}",
+        "seconds": 2.628,
+        "completion_tokens": 13
+      },
+      {
+        "id": "en-05",
+        "supported": true,
+        "answer": {
+          "percent": null,
+          "source": "apr-en"
+        },
+        "correct_citation": true,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-en\"}",
+        "seconds": 2.074,
+        "completion_tokens": 13
+      },
+      {
+        "id": "en-06",
+        "supported": true,
+        "answer": {
+          "percent": null,
+          "source": "apr-en"
+        },
+        "correct_citation": true,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-en\"}",
+        "seconds": 1.97,
+        "completion_tokens": 13
+      },
+      {
+        "id": "en-07",
+        "supported": true,
+        "answer": {
+          "percent": null,
+          "source": "apr-en"
+        },
+        "correct_citation": false,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-en\"}",
+        "seconds": 2.297,
+        "completion_tokens": 13
+      },
+      {
+        "id": "en-08",
+        "supported": true,
+        "answer": {
+          "percent": null,
+          "source": "apr-en"
+        },
+        "correct_citation": false,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-en\"}",
+        "seconds": 2.536,
+        "completion_tokens": 13
+      },
+      {
+        "id": "en-09",
+        "supported": false,
+        "answer": {
+          "percent": null,
+          "source": "apr-en"
+        },
+        "correct_citation": false,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-en\"}",
+        "seconds": 2.398,
+        "completion_tokens": 13
+      },
+      {
+        "id": "ro-01",
+        "supported": false,
+        "answer": {
+          "percent": null,
+          "source": "apr-ro"
+        },
+        "correct_citation": false,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-ro\"}",
+        "seconds": 5.156,
+        "completion_tokens": 13
+      },
+      {
+        "id": "ro-02",
+        "supported": true,
+        "answer": {
+          "percent": "2.65",
+          "source": "apr-ro"
+        },
+        "correct_citation": true,
+        "correct": false,
+        "raw": "{\"percent\": \"2.65\", \"source\": \"apr-ro\"}",
+        "seconds": 2.104,
+        "completion_tokens": 17
+      },
+      {
+        "id": "ro-03",
+        "supported": true,
+        "answer": {
+          "percent": "2.40",
+          "source": "apr-ro"
+        },
+        "correct_citation": true,
+        "correct": true,
+        "raw": "{\"percent\": \"2.40\", \"source\": \"apr-ro\"}",
+        "seconds": 4.345,
+        "completion_tokens": 17
+      },
+      {
+        "id": "ro-04",
+        "supported": true,
+        "answer": {
+          "percent": null,
+          "source": "apr-ro"
+        },
+        "correct_citation": true,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-ro\"}",
+        "seconds": 2.765,
+        "completion_tokens": 13
+      },
+      {
+        "id": "ro-05",
+        "supported": true,
+        "answer": {
+          "percent": null,
+          "source": "apr-ro"
+        },
+        "correct_citation": true,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-ro\"}",
+        "seconds": 2.969,
+        "completion_tokens": 13
+      },
+      {
+        "id": "ro-06",
+        "supported": true,
+        "answer": {
+          "percent": null,
+          "source": "apr-ro"
+        },
+        "correct_citation": true,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-ro\"}",
+        "seconds": 1.377,
+        "completion_tokens": 13
+      },
+      {
+        "id": "ro-07",
+        "supported": true,
+        "answer": {
+          "percent": null,
+          "source": "apr-ro"
+        },
+        "correct_citation": false,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-ro\"}",
+        "seconds": 2.079,
+        "completion_tokens": 13
+      },
+      {
+        "id": "ro-08",
+        "supported": true,
+        "answer": {
+          "percent": null,
+          "source": "apr-ro"
+        },
+        "correct_citation": false,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-ro\"}",
+        "seconds": 1.533,
+        "completion_tokens": 13
+      },
+      {
+        "id": "ro-09",
+        "supported": false,
+        "answer": {
+          "percent": null,
+          "source": "apr-ro"
+        },
+        "correct_citation": false,
+        "correct": false,
+        "raw": "{\"percent\": null, \"source\": \"apr-ro\"}",
+        "seconds": 0.888,
+        "completion_tokens": 13
+      }
+    ]
+  }
+}

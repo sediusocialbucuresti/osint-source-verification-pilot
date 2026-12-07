@@ -1,0 +1,92 @@
+[
+  {
+    "id": "en-01",
+    "lang": "en",
+    "question": "What interest rate applied to the ECB deposit facility on 2025-04-18?"
+  },
+  {
+    "id": "en-02",
+    "lang": "en",
+    "question": "What interest rate applied to the ECB deposit facility on 2025-04-23?"
+  },
+  {
+    "id": "en-03",
+    "lang": "en",
+    "question": "What interest rate applied to the ECB main refinancing operations on 2025-06-04?"
+  },
+  {
+    "id": "en-04",
+    "lang": "en",
+    "question": "What interest rate applied to the ECB marginal lending facility on 2025-06-05?"
+  },
+  {
+    "id": "en-05",
+    "lang": "en",
+    "question": "What interest rate applied to the ECB deposit facility on 2025-06-06?"
+  },
+  {
+    "id": "en-06",
+    "lang": "en",
+    "question": "What interest rate applied to the ECB main refinancing operations on 2025-06-10?"
+  },
+  {
+    "id": "en-07",
+    "lang": "en",
+    "question": "What interest rate applied to the ECB deposit facility on 2025-06-11?"
+  },
+  {
+    "id": "en-08",
+    "lang": "en",
+    "question": "What interest rate applied to the ECB marginal lending facility on 2025-06-12?"
+  },
+  {
+    "id": "en-09",
+    "lang": "en",
+    "question": "What interest rate applied to the interest rate on an individual corporate loan on 2025-06-12?"
+  },
+  {
+    "id": "ro-01",
+    "lang": "ro",
+    "question": "Ce rată se aplica pentru facilitatea de depozit a BCE la 2025-04-18?"
+  },
+  {
+    "id": "ro-02",
+    "lang": "ro",
+    "question": "Ce rată se aplica pentru facilitatea de depozit a BCE la 2025-04-23?"
+  },
+  {
+    "id": "ro-03",
+    "lang": "ro",
+    "question": "Ce rată se aplica pentru operațiunile principale de refinanțare ale BCE la 2025-06-04?"
+  },
+  {
+    "id": "ro-04",
+    "lang": "ro",
+    "question": "Ce rată se aplica pentru facilitatea de creditare marginală a BCE la 2025-06-05?"
+  },
+  {
+    "id": "ro-05",
+    "lang": "ro",
+    "question": "Ce rată se aplica pentru facilitatea de depozit a BCE la 2025-06-06?"
+  },
+  {
+    "id": "ro-06",
+    "lang": "ro",
+    "question": "Ce rată se aplica pentru operațiunile principale de refinanțare ale BCE la 2025-06-10?"
+  },
+  {
+    "id": "ro-07",
+    "lang": "ro",
+    "question": "Ce rată se aplica pentru facilitatea de depozit a BCE la 2025-06-11?"
+  },
+  {
+    "id": "ro-08",
+    "lang": "ro",
+    "question": "Ce rată se aplica pentru facilitatea de creditare marginală a BCE la 2025-06-12?"
+  },
+  {
+    "id": "ro-09",
+    "lang": "ro",
+    "question": "Ce rată se aplica pentru dobânda unui credit individual pentru o companie la 2025-06-12?"
+  }
+]

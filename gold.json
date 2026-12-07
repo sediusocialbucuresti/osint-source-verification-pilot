@@ -1,0 +1,74 @@
+{
+  "en-01": {
+    "percent": null,
+    "source": null
+  },
+  "en-02": {
+    "percent": "2.25",
+    "source": "apr-en"
+  },
+  "en-03": {
+    "percent": "2.40",
+    "source": "apr-en"
+  },
+  "en-04": {
+    "percent": "2.65",
+    "source": "apr-en"
+  },
+  "en-05": {
+    "percent": "2.25",
+    "source": "apr-en"
+  },
+  "en-06": {
+    "percent": "2.40",
+    "source": "apr-en"
+  },
+  "en-07": {
+    "percent": "2.00",
+    "source": "jun-en"
+  },
+  "en-08": {
+    "percent": "2.40",
+    "source": "jun-en"
+  },
+  "en-09": {
+    "percent": null,
+    "source": null
+  },
+  "ro-01": {
+    "percent": null,
+    "source": null
+  },
+  "ro-02": {
+    "percent": "2.25",
+    "source": "apr-ro"
+  },
+  "ro-03": {
+    "percent": "2.40",
+    "source": "apr-ro"
+  },
+  "ro-04": {
+    "percent": "2.65",
+    "source": "apr-ro"
+  },
+  "ro-05": {
+    "percent": "2.25",
+    "source": "apr-ro"
+  },
+  "ro-06": {
+    "percent": "2.40",
+    "source": "apr-ro"
+  },
+  "ro-07": {
+    "percent": "2.00",
+    "source": "jun-ro"
+  },
+  "ro-08": {
+    "percent": "2.40",
+    "source": "jun-ro"
+  },
+  "ro-09": {
+    "percent": null,
+    "source": null
+  }
+}
